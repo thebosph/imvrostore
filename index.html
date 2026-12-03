@@ -4,15 +4,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="imvro store yakında burada.">
-    <meta name="theme-color" content="#f7f8fb">
+    <meta name="theme-color" content="#f4f4f4">
     <title>imvro store — Yakında</title>
     <style>
       :root {
         color-scheme: light;
         font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-        color: #151721;
-        background: #f7f8fb;
-        --accent: #3348d6;
+        color: #514d3f;
+        background: #f4f4f4;
+        --accent: #555128;
         --inset: clamp(0.625rem, 2.4vw, 1.75rem);
       }
 
@@ -31,44 +31,35 @@
         min-block-size: calc(100svh - 2 * var(--inset));
         place-items: center;
         padding: 3rem clamp(0.75rem, 4vw, 3rem);
-        border: 1px solid #d9dce8;
-        background: radial-gradient(ellipse at 50% 100%, #e4e8ff, transparent 67%);
+        border: 1px solid #dbd9d0;
         text-align: center;
       }
 
-      .mark {
-        display: block;
-        inline-size: clamp(2rem, 5vw, 3.25rem);
-        aspect-ratio: 1;
-        margin: 0 auto clamp(1.25rem, 4vw, 2.5rem);
-        background: var(--accent);
-        clip-path: polygon(50% 0, 64% 36%, 100% 50%, 64% 64%, 50% 100%, 36% 64%, 0 50%, 36% 36%);
+      .intro {
+        inline-size: min(100%, 32rem);
       }
 
       h1 {
         margin: 0;
-        font-size: clamp(2.375rem, 13vw, 9rem);
-        font-weight: 750;
-        line-height: 0.95;
-        letter-spacing: -0.075em;
       }
 
-      h1 em {
-        font-family: Georgia, "Times New Roman", serif;
-        font-weight: 400;
-        letter-spacing: -0.08em;
+      .logo {
+        display: block;
+        inline-size: 100%;
+        block-size: auto;
+        aspect-ratio: 5 / 3;
+        object-fit: cover;
+        object-position: 50% 46%;
       }
 
       .announcement {
-        margin: clamp(1rem, 3vw, 1.75rem) 0 0;
-        color: #494e63;
+        margin: 0.25rem 0 0;
         font-size: clamp(1.125rem, 2.5vw, 1.375rem);
         line-height: 1.5;
       }
 
       .credit {
-        margin: clamp(1.75rem, 6vw, 3.25rem) 0 0;
-        color: #494e63;
+        margin: clamp(1.5rem, 5vw, 2rem) 0 0;
         font-size: 1rem;
         line-height: 1.5;
       }
@@ -78,7 +69,7 @@
         inline-size: 2rem;
         block-size: 1px;
         margin: 0 auto 0.875rem;
-        background: #a4acca;
+        background: #b0ad98;
         content: "";
       }
 
@@ -102,9 +93,8 @@
   </head>
   <body>
     <main>
-      <div>
-        <span class="mark" aria-hidden="true"></span>
-        <h1>imvro <em>store</em></h1>
+      <div class="intro">
+        <h1><img class="logo" src="imvro-store-logo.jpeg" alt="imvro store" width="1476" height="1476"></h1>
         <p class="announcement">Yakında burada.</p>
         <p class="credit">by <a href="https://www.instagram.com/imvrosien/">imvrosien</a></p>
       </div>
